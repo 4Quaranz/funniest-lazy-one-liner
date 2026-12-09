@@ -1,0 +1,6 @@
+# Backup one-liners (not used by main.py -- the entry is the single line it writes)
+
+1. My to-do list and I have a deal: I write it, it waits, and we both pretend tomorrow is coming.
+2. I set my alarm for 6 a.m. so my dreams get a head start, then I sleep in to cheer them on.
+3. My fitness tracker filed a missing-person report -- my couch and I haven't moved since Tuesday.
+4. I bought a standing desk, then sat down to admire how productive it made me feel.
